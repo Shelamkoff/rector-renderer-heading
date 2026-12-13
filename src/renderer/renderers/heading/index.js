@@ -8,8 +8,8 @@ const styles = registerBundledRendererStyle(new URL('./styles.css?no-inline', im
  * Heading block renderer for the Rector document format.
  * Block type: 'heading' (not 'header')
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} _locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').HeadingBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} _locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').HeadingBlock>}
  */
 export function createHeaderRenderer(classPrefix, _locale) {
   return {
@@ -18,8 +18,8 @@ export function createHeaderRenderer(classPrefix, _locale) {
     styles: [styles],
 
     /**
-     * @param {import('../../../shared/blockDataTypes.js').HeadingBlock} block
-     * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+     * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').HeadingBlock} block
+     * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
      * @returns {HTMLElement}
      */
     render(block, parseInline, context = { ownerDocument: globalThis.document }) {
